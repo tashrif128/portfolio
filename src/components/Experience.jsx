@@ -16,7 +16,6 @@ export default function Experience() {
           Professional experience
         </motion.h2>
 
-
         <div className="relative pl-8 md:pl-10">
           <div className="absolute left-[7px] md:left-[9px] top-2 bottom-2 w-px bg-line" />
 
@@ -45,13 +44,8 @@ export default function Experience() {
                   </span>
                 </div>
 
-                {item.description && (
-                  <p className="text-sm text-muted mt-4 leading-relaxed max-w-xl">
-                    {item.description}
-                  </p>
-                )}
-
                 <ul className="mt-4 space-y-1.5 text-sm text-muted list-disc list-inside">
+                  {item.description && <li>{item.description}</li>}
                   {item.responsibilities.map((r, idx) => (
                     <li key={idx}>{r}</li>
                   ))}
