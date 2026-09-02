@@ -1,20 +1,20 @@
-// Portfolio content aligned with Tashrif Ahmed's CV dated 02 September 2026.
+// Portfolio content aligned with Tashrif Ahmed's latest CV (02 September 2026).
 
 export const expertise = [
   {
-    title: "Financial Analytics & Performance",
+    title: "Financial Planning & Performance",
     description:
-      "Experience supporting financial planning, management reporting, performance analysis, cost modelling, business cases, and data-driven decision support across finance and operations environments.",
+      "Experience supporting budgeting, forecasting, variance analysis, monthly closing, management reporting, and performance tracking across finance and business operations.",
   },
   {
     title: "Data Analytics & BI Reporting",
     description:
-      "Hands-on work with Excel and Power BI reporting, data cleaning and validation, KPI monitoring, and analysis of financial and operational datasets for management use.",
+      "Hands-on work with Excel and Power BI reporting, financial and operational data validation, KPI analysis, and management dashboards that translate data into actionable business insights.",
   },
   {
-    title: "ERP Data Quality & Business Analysis",
+    title: "Finance Data & ERP Quality",
     description:
-      "Experience maintaining and improving ERP data, documenting validation and reporting workflows, and collaborating across Finance, Sales, Operations, and IT to improve data accuracy and reporting efficiency.",
+      "Experience maintaining and improving financial and operational data in Microsoft Dynamics 365 Business Central, documenting validation workflows, and working cross-functionally to improve reporting accuracy.",
   },
   {
     title: "Quantitative Decision Support",
@@ -26,14 +26,14 @@ export const expertise = [
 export const experience = [
   {
     company: "QEP Express",
-    role: "Finance Data Analyst Intern",
+    role: "Finance Data Analyst",
     location: "Dhaka, Bangladesh",
     dates: "07/2023 — 01/2024",
     description:
-      "Supported financial and operational data maintenance, data quality, and management reporting within Microsoft Dynamics 365 Business Central.",
+      "Supported financial and operational data quality, ERP data maintenance, and management reporting within Microsoft Dynamics 365 Business Central.",
     responsibilities: [
       "Supported the maintenance and improvement of financial and operational data within Microsoft Dynamics 365 Business Central",
-      "Collected, cleaned, and validated financial, customer, product, and order-related datasets",
+      "Assisted in collecting, cleaning, and validating financial, customer, product, and order-related datasets",
       "Identified missing, duplicate, and inconsistent records and supported the correction process",
       "Prepared Excel reports and Power BI dashboards for financial analysis and management reporting",
       "Documented data-quality standards, validation procedures, and reporting workflows",
@@ -43,37 +43,38 @@ export const experience = [
   },
   {
     company: "Environment Development Engineering",
-    role: "Logistics Analyst",
+    role: "Finance & Operations Analyst",
     location: "Dhaka, Bangladesh",
     dates: "02/2020 — 04/2022",
     description:
-      "Analyzed customer and operational requirements to support cost-effective 3PL, warehouse, ERP/WMS, and logistics improvement initiatives.",
+      "Supported budgeting, forecasting, financial performance analysis, management reporting, and cross-functional decision support across selected business areas.",
     responsibilities: [
-      "Analyzed customer requirements and designed cost-effective 3PL solutions, including warehouse layouts, process flows, SOPs, and operational controls",
-      "Developed Excel-based cost models, business cases, and ROI analyses while identifying improvement opportunities through Lean and BPR methods",
-      "Coordinated warehouse start-ups, client onboarding, and project milestones with Operations, Commercial, IT, Finance, and HR teams",
-      "Used SAP ERP, SAP EWM, and Odoo Inventory while supporting WMS implementation, UAT, user training, and post-implementation activities",
-      "Created Power BI and Excel dashboards to monitor inventory accuracy, order fulfilment, warehouse productivity, and project performance",
-      "Researched logistics automation and industry best practices while maintaining operational, safety, and customer-compliance standards",
+      "Managed budgeting, forecasting, and performance tracking for marketing investments, operating expenses, and selected business areas",
+      "Analyzed financial performance against budget and forecast, identifying key variances, risks, opportunities, and business drivers",
+      "Partnered with Marketing, Category, and cross-functional teams to evaluate initiatives, monitor investment effectiveness, and align business priorities with financial targets",
+      "Coordinated monthly closing, forecasting, and management reporting, ensuring accurate and timely financial insights",
+      "Supported annual budgeting and quarterly forecast cycles by consolidating stakeholder inputs and validating financial assumptions",
+      "Prepared management reports, dashboards, and performance reviews, translating financial data into clear and actionable insights",
+      "Supported reporting, controlling, and finance administration activities while coordinating assigned tasks with junior team members",
     ],
-    tools: ["SAP ERP", "SAP EWM", "Odoo Inventory", "WMS", "Power BI", "Excel"],
+    tools: ["Excel", "Power BI", "Budgeting", "Forecasting", "Variance Analysis", "Management Reporting"],
   },
   {
     company: "Foptex (Pvt) Ltd",
-    role: "Junior Logistics & Supply Chain Operations Executive",
+    role: "Part-Time Finance Assistant",
     location: "Dhaka, Bangladesh",
     dates: "10/2016 — 01/2020",
     description:
-      "Supported daily logistics and distribution planning, operational KPI tracking, shipment coordination, and logistics-partner performance reporting.",
+      "Supported day-to-day accounting, financial record maintenance, reconciliations, closing activities, and preparation of finance reporting information.",
     responsibilities: [
-      "Supported daily logistics and distribution planning by coordinating with warehouses, transport partners, suppliers, and internal teams",
-      "Monitored delivery volumes, schedules, inventory availability, capacity requirements, and logistics costs using Excel-based reports",
-      "Tracked operational KPIs, including on-time delivery, service quality, shipment delays, stock availability, and cost efficiency",
-      "Assisted with route planning, shipment coordination, and distribution activities to support timely and cost-effective deliveries",
-      "Maintained accurate shipment data, operational documents, partner records, and periodic performance reports",
-      "Supported logistics-partner coordination, SOP compliance, and process-improvement initiatives",
+      "Supported daily accounting activities, including processing, reviewing, and recording financial transactions",
+      "Assisted with invoice processing, expense tracking, account reconciliation, and maintenance of accurate financial records",
+      "Supported the preparation of financial reports, balance sheet information, and cash flow summaries",
+      "Assisted with monthly and annual closing activities by preparing and validating supporting financial documentation",
+      "Contributed to budget planning, financial analysis, and finance-related projects by preparing and reviewing relevant data",
+      "Helped ensure financial records and documentation complied with internal accounting procedures and reporting requirements",
     ],
-    tools: ["Excel", "Logistics & Distribution Planning", "KPI Reporting"],
+    tools: ["Excel", "Financial Reporting", "Account Reconciliation", "Budget Support"],
   },
 ];
 

@@ -44,10 +44,10 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.3 }}
             className="mt-6 text-base md:text-lg text-muted max-w-xl leading-relaxed"
           >
-            Finance and business analyst with 6+ years of experience across
-            financial and operational data, management reporting, ERP data
-            quality, logistics, and performance analysis. Currently pursuing an
-            M.Sc. in Operations Research &amp; Business Analytics with a Financial
+            Finance and business analyst with 6+ years of experience in
+            financial planning, budgeting, forecasting, performance analysis,
+            management reporting, and financial data quality. Currently pursuing
+            an M.Sc. in Operations Research &amp; Business Analytics with a Financial
             Engineering focus, combining Excel, Power BI, Python, and SQL to
             support data-driven business decisions.
           </motion.p>

@@ -1,24 +1,31 @@
 export const skillCategories = [
   {
     title: "Data Analysis & Reporting",
-    items: ["Microsoft Excel", "Microsoft Power BI"],
+    items: ["Excel", "Power BI"],
   },
   {
-    title: "Programming & Data Processing",
+    title: "Programming",
     items: ["Python", "Pandas", "NumPy", "Matplotlib"],
   },
   {
-    title: "Database Technologies",
-    items: ["SQL", "MySQL", "Relational Databases", "ER Modelling"],
+    title: "Databases",
+    items: ["SQL", "MySQL", "Relational Databases"],
   },
   {
-    title: "ERP & Operational Systems",
+    title: "ERP Systems",
     items: [
-      "SAP ERP — Basic Knowledge",
-      "SAP EWM",
-      "Odoo Inventory",
       "Microsoft Dynamics 365 Business Central",
-      "Warehouse Management Systems",
+      "SAP ERP — Basic Knowledge",
+    ],
+  },
+  {
+    title: "Finance & Performance",
+    items: [
+      "Budgeting",
+      "Forecasting",
+      "Variance Analysis",
+      "Financial Reporting",
+      "Management Reporting",
     ],
   },
   {

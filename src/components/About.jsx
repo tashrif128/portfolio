@@ -18,9 +18,9 @@ export default function About() {
           <div className="space-y-5 text-muted leading-relaxed max-w-xl">
             <p>
               I'm a detail-oriented finance and business analyst with over{" "}
-              <span className="text-ink">six years of experience</span> across
+              <span className="text-ink">six years of experience</span> in
               financial planning, data analysis, performance management,
-              management reporting, logistics, and business operations.
+              management reporting, and finance operations.
             </p>
             <p>
               I'm currently pursuing an{" "}
@@ -35,12 +35,13 @@ export default function About() {
               <span className="text-ink">Financial Engineering</span>.
             </p>
             <p>
-              My experience combines financial and operational data quality,
-              Excel and Power BI reporting, ERP data maintenance, cost and KPI
-              analysis, 3PL and warehouse analysis, and cross-functional
-              business support. Academic work extends that foundation into
-              Python, econometrics, machine learning, SQL, databases,
-              blockchain, and option pricing.
+              My professional experience covers budgeting, forecasting,
+              variance analysis, closing and management reporting, financial
+              and operational data quality, ERP data maintenance, Excel and
+              Power BI reporting, and cross-functional decision support.
+              Academic work extends that foundation into Python, SQL,
+              econometrics, machine learning, databases, blockchain, and option
+              pricing.
             </p>
           </div>
         </motion.div>
