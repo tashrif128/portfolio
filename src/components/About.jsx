@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import AnimatedCounter from "./AnimatedCounter.jsx";
 import { stats } from "../data/profile.js";
 
 export default function About() {
@@ -58,7 +57,9 @@ export default function About() {
               key={s.label}
               className="border border-line rounded-lg p-6 bg-surface/40"
             >
-              <AnimatedCounter value={s.value} suffix={s.suffix} />
+              <span className="num text-4xl md:text-5xl text-ink">
+                {s.value}{s.suffix}
+              </span>
               <p className="text-sm text-muted mt-2">{s.label}</p>
             </div>
           ))}
