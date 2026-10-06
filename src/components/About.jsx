@@ -16,10 +16,11 @@ export default function About() {
           </h2>
           <div className="space-y-5 text-muted leading-relaxed max-w-xl">
             <p>
-              I'm a detail-oriented finance and business analyst with over{" "}
-              <span className="text-ink">six years of experience</span> in
-              financial planning, data analysis, performance management,
-              management reporting, and finance operations.
+              I'm a detail-oriented finance and business analyst with
+              experience across{" "}
+              <span className="text-ink">three finance roles</span> in
+              financial planning, controlling, data analysis, performance
+              management, management reporting, and finance operations.
             </p>
             <p>
               I'm currently pursuing an{" "}
@@ -41,6 +42,14 @@ export default function About() {
               Academic work extends that foundation into Python, SQL,
               econometrics, machine learning, databases, blockchain, and option
               pricing.
+            </p>
+            <p>
+              I'm looking for an{" "}
+              <span className="text-ink">internship or working student role</span>{" "}
+              in Finance, Controlling, FP&amp;A, Treasury, Business Intelligence,
+              or Data Analytics, where I can support planning, reporting, and
+              analysis with clear, reliable numbers. I speak English fluently
+              and German at B2 level.
             </p>
           </div>
         </motion.div>

@@ -44,12 +44,14 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.3 }}
             className="mt-6 text-base md:text-lg text-muted max-w-xl leading-relaxed"
           >
-            Finance and business analyst with 6+ years of experience in
-            financial planning, budgeting, forecasting, performance analysis,
-            management reporting, and financial data quality. Currently pursuing
-            an M.Sc. in Operations Research &amp; Business Analytics with a Financial
-            Engineering focus, combining Excel, Power BI, Python, and SQL to
-            support data-driven business decisions.
+            Finance and business analyst with hands-on experience across three
+            finance roles in budgeting, forecasting, variance analysis,
+            management reporting, controlling, and financial data quality.
+            M.Sc. student in Operations Research &amp; Business Analytics
+            (Financial Engineering), combining Excel, Power BI, Python, and SQL
+            to support data-driven business decisions. Open to internships and
+            working student roles in Finance, Controlling, FP&amp;A, Business
+            Intelligence, and Data Analytics.
           </motion.p>
 
           <motion.div

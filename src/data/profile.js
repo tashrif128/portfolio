@@ -1,4 +1,4 @@
-// Portfolio content aligned with Tashrif Ahmed's latest CV (02 September 2026).
+// Portfolio content aligned with Tashrif Ahmed's latest CV (October 2026).
 
 export const expertise = [
   {
@@ -26,7 +26,7 @@ export const expertise = [
 export const experience = [
   {
     company: "QEP Express",
-    role: "Finance Data Analyst",
+    role: "Finance Data Analyst (Part-Time)",
     location: "Dhaka, Bangladesh",
     dates: "07/2023 — 01/2024",
     description:
@@ -43,7 +43,7 @@ export const experience = [
   },
   {
     company: "Environment Development Engineering",
-    role: "Finance & Operations Analyst",
+    role: "Finance & Operations Analyst (Full-Time)",
     location: "Dhaka, Bangladesh",
     dates: "02/2020 — 04/2022",
     description:
@@ -61,7 +61,7 @@ export const experience = [
   },
   {
     company: "Foptex (Pvt) Ltd",
-    role: "Part-Time Finance Assistant",
+    role: "Finance Assistant (Part-Time)",
     location: "Dhaka, Bangladesh",
     dates: "10/2016 — 01/2020",
     description:
@@ -83,7 +83,7 @@ export const education = [
     degree: "M.Sc. Operations Research & Business Analytics",
     specialization: "Field of Study: Financial Engineering",
     institution: "Otto-von-Guericke University Magdeburg, Germany",
-    dates: "Present",
+    dates: "Expected graduation: 10/2027",
     notes:
       "Graduate study focused on analytical and quantitative methods for business and financial decision-making.",
   },
@@ -145,13 +145,13 @@ export const certifications = [
 
 export const languages = [
   { name: "English", level: "Fluent" },
-  { name: "German", level: "B1 · B2 in progress" },
+  { name: "German", level: "B2" },
 ];
 
 export const stats = [
-  { label: "Years of professional experience", value: 6, suffix: "+" },
-  { label: "Professional roles", value: 3, suffix: "" },
+  { label: "Finance roles (full-time & part-time)", value: 3, suffix: "" },
   { label: "Academic projects", value: 4, suffix: "" },
+  { label: "Languages (English fluent, German B2)", value: 2, suffix: "" },
 ];
 
 export const contact = {
@@ -160,5 +160,5 @@ export const contact = {
   github: "https://github.com/tashrif128?tab=repositories",
   linkedin: "https://www.linkedin.com/in/tashrif-128/",
   location: "Magdeburg, Germany",
-  relocation: "Available for immediate relocation",
+  relocation: "Available for immediate relocation · Open to internships & working student roles",
 };

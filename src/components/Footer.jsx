@@ -7,7 +7,7 @@ export default function Footer() {
           © {year} Tashrif Ahmed. All rights reserved.
         </p>
         <p className="text-xs text-muted text-center sm:text-right">
-          Financial Analytics · Business &amp; Data Analytics · Open to relocation
+          Finance · Controlling · Business &amp; Data Analytics · Open to internships, working student roles &amp; relocation
         </p>
       </div>
     </footer>
