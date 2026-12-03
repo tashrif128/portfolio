@@ -25,6 +25,21 @@ export const expertise = [
 
 export const experience = [
   {
+    company: "TT Express GmbH (service partner of J&T Express)",
+    role: "Logistics Operations Manager (Part-Time, Remote)",
+    location: "Germany",
+    dates: "10/2026 — Present",
+    description:
+      "Manage customer service and logistics operations across two delivery outlets for J&T Express.",
+    responsibilities: [
+      "Manage daily customer service and logistics operations across two delivery outlets, ensuring timely resolution of complaints and tickets",
+      "Conduct shipment audits, investigate missing parcels and validate Proof of Delivery (POD) in line with company standards",
+      "Train, guide and support delivery drivers and resolve operational and delivery-related issues",
+      "Monitor driver performance, implement corrective measures and prepare operational reports and feedback for J&T Express to improve delivery quality and efficiency",
+    ],
+    tools: ["Operations Management", "Logistics Management", "Customer Service", "Operational Reporting"],
+  },
+  {
     company: "QEP Express",
     role: "Finance Data Analyst (Part-Time)",
     location: "Dhaka, Bangladesh",
