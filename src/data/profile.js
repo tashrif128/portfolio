@@ -27,7 +27,7 @@ export const experience = [
   {
     company: "TT Express GmbH (service partner of J&T Express)",
     role: "Logistics Operations Manager (Part-Time, Remote)",
-    location: "Germany",
+    location: "Bürstadt, Germany",
     dates: "10/2026 — Present",
     description:
       "Manage customer service and logistics operations across two delivery outlets for J&T Express.",
@@ -89,7 +89,7 @@ export const education = [
     degree: "M.Sc. Operations Research & Business Analytics",
     specialization: "Field of Study: Financial Engineering",
     institution: "Otto-von-Guericke University Magdeburg, Germany",
-    dates: "Expected graduation: 10/2027",
+    dates: "Expected graduation: 02/2028",
     notes:
       "Graduate study focused on analytical and quantitative methods for business and financial decision-making.",
   },
