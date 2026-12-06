@@ -28,7 +28,7 @@ export const experience = [
     company: "TT Express GmbH (service partner of J&T Express)",
     role: "Logistics Operations Manager (Part-Time, Remote)",
     location: "Bürstadt, Germany",
-    dates: "10/2026 — Present",
+    dates: "06/2026 — Present",
     description:
       "Manage customer service and logistics operations across two delivery outlets for J&T Express.",
     responsibilities: [
